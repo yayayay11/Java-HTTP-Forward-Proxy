@@ -1,0 +1,12 @@
+# 编译产物与运行日志
+build/
+*.class
+*.log
+*.err
+
+# 临时工作目录
+.cache/
+.workbuddy/
+.slidep/
+.ppt_work_v1/
+预览/
