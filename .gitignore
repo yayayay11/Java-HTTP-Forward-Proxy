@@ -10,3 +10,5 @@ build/
 .slidep/
 .ppt_work_v1/
 预览/
+# 课程报告（不纳入代码仓库）
+Java语言及网络编程课程报告_*.pdf
